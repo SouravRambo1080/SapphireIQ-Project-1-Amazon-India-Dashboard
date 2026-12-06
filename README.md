@@ -104,13 +104,3 @@ amazon-india-sales-dashboard/
 
 ---
 
-## 👤 Author
-
-**[Your Name]**  
-*Data Analyst | Business Intelligence & Excel Reporting*  
-* [LinkedIn](https://www.linkedin.com/in/your-profile)  
-* [GitHub](https://github.com/your-username)  
-* [Portfolio / Email](mailto:your.email@example.com)
-
----
-*Disclaimer: This dataset represents a simulated e-commerce dataset created for analytical, portfolio, and business intelligence demonstration purposes.*
