@@ -1,0 +1,8 @@
+# Ignore temporary Microsoft Excel lock files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
