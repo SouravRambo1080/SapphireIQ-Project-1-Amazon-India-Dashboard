@@ -105,11 +105,11 @@ amazon-india-sales-dashboard/
 
 ## 👤 Author
 
-**[Your Name]**  
+**Sourav Thakur**  
 *Data Analyst | Business Intelligence & Excel Reporting*  
-* [LinkedIn](https://www.linkedin.com/in/your-profile)  
-* [GitHub](https://github.com/your-username)  
-* [Portfolio / Email](mailto:your.email@example.com)
+* [LinkedIn](https://www.linkedin.com/in/sourav-thakur-947b52251)  
+* [GitHub](https://github.com/your-SouravRambo1080)  
+* [Portfolio / Email](thakursourav0099@gmailcom)
 
 ---
 *Disclaimer: This dataset represents a simulated e-commerce dataset created for analytical, portfolio, and business intelligence demonstration purposes.*
